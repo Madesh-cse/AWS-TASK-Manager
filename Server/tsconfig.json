@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "ignoreDeprecations": "6.0",
+    "types": ["node"],
+    "typeRoots": ["./src/Types", "./node_modules/@types"]
+  },
+}
+
+// madesh10cse_db_user
+// Q5JHJLeyj7YUHNVU
+//mongodb+srv://madesh10cse_db_user:<db_password>@cluster0.phgwnur.mongodb.net/?appName=Cluster0
